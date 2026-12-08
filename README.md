@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:beerwaramat@gmail.com"><img src="https://img.shields.io/badge/Email-beerwaramat%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email beerwaramat@gmail.com" /></a>
-  <img src="https://img.shields.io/badge/Location-Hat_Yai,_Thailand-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Hat Yai, Thailand" />
-  <img src="https://img.shields.io/badge/Open_to-IT_roles_in_Bangkok-16A34A?style=for-the-badge" alt="Open to IT roles in Bangkok" />
+  <a href="mailto:beerwaramat@gmail.com"><img src="assets/badges/email-beerwaramat-gmail-com-ea4335-fbd9e0.svg" alt="Email beerwaramat@gmail.com" /></a>
+  <img src="assets/badges/location-hat-yai-thailand-2563eb-118d21.svg" alt="Location: Hat Yai, Thailand" />
+  <img src="assets/badges/open-to-it-roles-in-bangkok-16a34a-ccc28b.svg" alt="Open to IT roles in Bangkok" />
 </p>
 
 ## About
@@ -18,14 +18,14 @@
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,firebase,supabase,vercel,python,powershell,docker,git,githubactions,windows&perline=13" alt="Next.js, React, TypeScript, Tailwind CSS, Firebase, Supabase, Vercel, Python, PowerShell, Docker, Git, GitHub Actions, Windows" />
+  <img src="assets/badges/icons-f2a9da.svg" alt="Next.js, React, TypeScript, Tailwind CSS, Firebase, Supabase, Vercel, Python, PowerShell, Docker, Git, GitHub Actions, Windows" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/Google_Workspace-34A853?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="assets/badges/n8n-ea4b71-ba905f.svg" alt="n8n" />
+  <img src="assets/badges/apps-script-4285f4-a45446.svg" alt="Google Apps Script" />
+  <img src="assets/badges/google-workspace-34a853-9de496.svg" alt="Google Workspace" />
+  <img src="assets/badges/gemini-8e75b2-b3a5e0.svg" alt="Gemini" />
+  <img src="assets/badges/claude-code-d97757-a1dada.svg" alt="Claude Code" />
 </p>
 
 ## Featured projects
@@ -38,9 +38,9 @@
 ### QuestLife
 A self-improvement app built like an RPG. Quests, habits and skill trees level up six life stats. 36 AI flows on Gemini score quests, build skill trees, read bank statements from photos and analyse meals, alongside 13 finance calculators. Over 800 commits.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Genkit](https://img.shields.io/badge/Genkit_%2B_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Next.js](assets/badges/next-js-000000-206052.svg) ![Firebase](assets/badges/firebase-dd2c00-b70b17.svg) ![Genkit](assets/badges/genkit-gemini-8e75b2-6681f8.svg) ![Vitest](assets/badges/vitest-6e9f18-b3b174.svg)
 
-![Private repository](https://img.shields.io/badge/Repository-Private-64748B?style=flat-square&logo=github&logoColor=white)
+![Private repository](assets/badges/repository-private-64748b-a1b1fc.svg)
 
 </td>
 <td width="50%" valign="top">
@@ -49,9 +49,9 @@ A self-improvement app built like an RPG. Quests, habits and skill trees level u
 ### FinFlow
 A cash-flow app for small businesses. A calendar heatmap of daily profit, monthly profit goals and AI analysis of cash-flow trends, plus products and orders, quotations and receipts as PDF, paid plans through Omise and an admin console.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Genkit](https://img.shields.io/badge/Genkit_%2B_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Omise](https://img.shields.io/badge/Omise-1A56F0?style=flat-square)
+![Next.js](assets/badges/next-js-000000-206052.svg) ![Firebase](assets/badges/firebase-dd2c00-b70b17.svg) ![Genkit](assets/badges/genkit-gemini-8e75b2-6681f8.svg) ![Omise](assets/badges/omise-1a56f0-dcd10a.svg)
 
-![Private repository](https://img.shields.io/badge/Repository-Private-64748B?style=flat-square&logo=github&logoColor=white)
+![Private repository](assets/badges/repository-private-64748b-a1b1fc.svg)
 
 </td>
 </tr>
@@ -62,9 +62,9 @@ A cash-flow app for small businesses. A calendar heatmap of daily profit, monthl
 ### MoneyWise
 A personal finance dashboard: accounts, transactions with quick add and CSV import, monthly budgets, a yearly plan, and a planner for retirement, investing, debt payoff and emergency funds.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![Next.js](assets/badges/next-js-000000-206052.svg) ![Supabase](assets/badges/supabase-3fcf8e-c18b17.svg) ![Chart.js](assets/badges/chart-js-ff6384-2f8379.svg)
 
-[![View repository](https://img.shields.io/badge/View_repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MIDBEER/moneywise)
+[![View repository](assets/badges/view-repository-181717-cde227.svg)](https://github.com/MIDBEER/moneywise)
 
 </td>
 <td width="50%" valign="top">
@@ -73,9 +73,9 @@ A personal finance dashboard: accounts, transactions with quick add and CSV impo
 ### GridCraft Thai Patches
 Open-source work on Thai text in GridCraft, a spreadsheet written in Rust: bug reports with evidence and root cause, scripts that build reproduction workbooks, and a drafted patch for digits floating above Thai text.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Rust](assets/badges/rust-000000-e5a7da.svg) ![Python](assets/badges/python-3776ab-6af2d5.svg) ![GitHub Actions](assets/badges/github-actions-2088ff-4abc81.svg)
 
-[![View repository](https://img.shields.io/badge/View_repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MIDBEER/gridcraft-thai-patches)
+[![View repository](assets/badges/view-repository-181717-cde227.svg)](https://github.com/MIDBEER/gridcraft-thai-patches)
 
 </td>
 </tr>
